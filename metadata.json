@@ -1,0 +1,6 @@
+{
+  "name": "SlideShort",
+  "description": "Create 9:16 YouTube Shorts from images and PDFs with voiceover recording, clean page-turn controls, editing tools, and dual-track background score mixing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

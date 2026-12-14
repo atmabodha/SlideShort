@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Strictly expose only finalized exported Shorts MP4s, never cacheDir or private PDFs/WAVs -->
+    <external-files-path
+        name="exported_shorts"
+        path="Movies/SlideShort/" />
+</paths>
